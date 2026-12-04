@@ -293,25 +293,21 @@ A lightweight personal CRM for organising contacts, scheduling follow-ups, and r
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=arafatgw5-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=58A6FF" alt="Easin Arafat's GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arafatgw5-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" alt="Easin Arafat's top languages" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=arafatgw5-cpu&theme=tokyonight&hide_border=true&background=0D1117" alt="Easin Arafat's GitHub streak" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=arafatgw5-cpu&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Easin Arafat's GitHub trophies" />
-
-<br/>
-
 <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arafatgw5-cpu&theme=github_dark" alt="Easin Arafat's GitHub profile summary" />
 
 <br/><br/>
 
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arafatgw5-cpu&theme=github_dark" alt="Easin Arafat's GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arafatgw5-cpu&theme=github_dark&utcOffset=6" alt="Easin Arafat's productive time" />
+
+<br/><br/>
+
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arafatgw5-cpu&theme=github_dark" alt="Easin Arafat's most-used languages by commit" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arafatgw5-cpu&theme=github_dark" alt="Easin Arafat's repositories per language" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=arafatgw5-cpu&theme=tokyonight&hide_border=true&background=0D1117" alt="Easin Arafat's GitHub streak" />
 
 </div>
 

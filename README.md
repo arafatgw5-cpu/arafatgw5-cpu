@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://arafat-nexus-2.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Site-7C3AED?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/easin-arafat-2147473a9/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/easin-arafat-gw5/"><img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:arafatgw5@gmail.com"><img src="https://img.shields.io/badge/Email-Get_In_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <a href="https://github.com/arafatgw5-cpu"><img src="https://img.shields.io/badge/GitHub-Follow_Me-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
@@ -332,7 +332,7 @@ A lightweight personal CRM for organising contacts, scheduling follow-ups, and r
 <a href="https://arafat-nexus-2.vercel.app/">
   <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
 </a>
-<a href="https://www.linkedin.com/in/easin-arafat-2147473a9/">
+<a href="https://www.linkedin.com/in/easin-arafat-gw5/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="mailto:arafatgw5@gmail.com">

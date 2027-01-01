@@ -280,6 +280,7 @@ A lightweight personal CRM for organising contacts, scheduling follow-ups, and r
 
 | Project | What it is | Tech |
 |---|---|---|
+| **🏢 JONAKK** | Live at [jonakk.com](https://jonakk.com) — built by Easin Arafat, Head of Website & App Development | Next.js · TypeScript |
 | **🧩 Task & Image Annotation SaaS** | Kanban task management with polygon image annotation, JWT refresh authentication | Next.js · TypeScript · Django · PostgreSQL |
 | **🎓 MediQueue — Tutor Booking** | Tutor booking with slot management, Better Auth with Google login, HeroUI interface | JavaScript · Better Auth · HeroUI |
 | **📚 SkillSphere** | Online learning platform with authentication, protected course details, course search | React · JavaScript · Tailwind CSS |
@@ -307,15 +308,15 @@ A lightweight personal CRM for organising contacts, scheduling follow-ups, and r
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=arafatgw5-cpu&theme=tokyonight&hide_border=true&background=0D1117" alt="Easin Arafat's GitHub streak" />
+
 
 </div>
 
-## 📈 Contribution Graph
+
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arafatgw5-cpu&bg_color=0D1117&color=58A6FF&line=DB2777&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity" alt="Easin Arafat's GitHub contribution graph" />
+
 
 </div>
 
